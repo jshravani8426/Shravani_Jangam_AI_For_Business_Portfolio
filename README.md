@@ -30,5 +30,3 @@ Throughout this course, I used generative AI as a learning and technical support
 
 ## Link to the Project Notebooks <br>
 [Link to Project on Google] (https://drive.google.com/drive/folders/1rhmZ1_GEL0p1ywn_E10pPJ1PBLDL5s_a?usp=sharing)
-
-[Link to Project on Google](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)
